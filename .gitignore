@@ -1,0 +1,488 @@
+# ============================================================
+# VENTUREINTEL - FULL GITIGNORE
+# Backend + Frontend
+# ============================================================
+
+
+# ============================================================
+# ENVIRONMENT VARIABLES / SECRETS
+# ============================================================
+
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# Local environment overrides
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+
+# ============================================================
+# PYTHON / BACKEND
+# ============================================================
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Python compiled files
+*.so
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# Python package metadata
+pip-wheel-metadata/
+share/python-wheels/
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+.cache/
+hypothesis/
+
+# Type checking
+.mypy_cache/
+.dmypy.json
+dmypy.json
+.pyre/
+
+# Ruff
+.ruff_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Pylint
+.pylint.d/
+
+# PyCharm
+.idea/
+
+# VS Code
+.vscode/
+
+# Python logs
+*.log
+
+
+# ============================================================
+# FASTAPI / UVICORN
+# ============================================================
+
+# Local server files
+*.pid
+
+# Runtime files
+run/
+tmp/
+
+# Local SQLite databases
+*.db
+*.sqlite
+*.sqlite3
+
+# SQLite journal files
+*.db-journal
+*.sqlite-journal
+
+
+# ============================================================
+# BACKEND DATABASE / VECTOR DB / ML DATA
+# ============================================================
+
+# Local PostgreSQL dumps
+*.sql.gz
+*.dump
+
+# Vector databases
+chroma/
+chroma_db/
+.chroma/
+qdrant_storage/
+faiss_index/
+
+# Local ML models
+models/
+model/
+checkpoints/
+weights/
+
+# Large datasets
+datasets/
+*.csv
+*.parquet
+*.jsonl
+
+# Exception: keep small example data if needed
+!data/.gitkeep
+!data/example.csv
+
+
+# ============================================================
+# NODE / FRONTEND
+# ============================================================
+
+# Dependencies
+node_modules/
+
+# Package manager
+.npm/
+.pnpm-store/
+.yarn/
+.yarn-cache/
+
+# Yarn
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+
+# Build output
+dist/
+build/
+out/
+
+# Next.js
+.next/
+.next/*
+.vercel/
+
+# Vite
+.vite/
+
+# React
+.cache/
+
+# Parcel
+.parcel-cache/
+
+# Turborepo
+.turbo/
+
+# Storybook
+storybook-static/
+
+
+# ============================================================
+# FRONTEND ENV FILES
+# ============================================================
+
+# Vite
+frontend/.env
+frontend/.env.*
+!frontend/.env.example
+
+# React / Node
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+
+# ============================================================
+# BACKEND ENV FILES
+# ============================================================
+
+backend/.env
+backend/.env.*
+!backend/.env.example
+
+backend/.env.local
+backend/.env.development.local
+backend/.env.test.local
+backend/.env.production.local
+
+
+# ============================================================
+# TYPESCRIPT
+# ============================================================
+
+*.tsbuildinfo
+
+
+# ============================================================
+# LOGS
+# ============================================================
+
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+
+# ============================================================
+# OS FILES
+# ============================================================
+
+# Windows
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Linux
+*~
+
+
+# ============================================================
+# IDE / EDITORS
+# ============================================================
+
+.idea/
+.vscode/
+*.swp
+*.swo
+*.swn
+
+# VS Code local history
+.history/
+
+# Cursor
+.cursor/
+
+# JetBrains
+*.iml
+
+
+# ============================================================
+# DOCKER
+# ============================================================
+
+# Docker local overrides
+docker-compose.override.yml
+docker-compose.local.yml
+
+# Docker volumes
+.docker/
+
+# Local Docker environment
+docker.env
+
+
+# ============================================================
+# LLM / AI LOCAL FILES
+# ============================================================
+
+# Ollama / local model files
+ollama/
+*.gguf
+*.ggml
+*.safetensors
+*.bin
+
+# HuggingFace cache
+.huggingface/
+.cache/huggingface/
+
+# Transformers cache
+.cache/torch/
+.cache/huggingface/
+
+
+# ============================================================
+# PLAYWRIGHT
+# ============================================================
+
+# Playwright reports
+playwright-report/
+blob-report/
+
+# Playwright test artifacts
+test-results/
+
+# Browser binaries
+# Uncomment if browsers are installed locally inside project
+# playwright-browsers/
+
+
+# ============================================================
+# TESTING
+# ============================================================
+
+coverage/
+.nyc_output/
+
+# Jest
+jest-cache/
+
+# Cypress
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+
+
+# ============================================================
+# TEMPORARY FILES
+# ============================================================
+
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Backups
+*.bak
+*.backup
+
+# OS/editor temporary
+*.swp
+*.swo
+
+
+# ============================================================
+# GENERATED FILES
+# ============================================================
+
+generated/
+generated_files/
+exports/
+uploads/
+downloads/
+
+# PDF/document outputs generated locally
+*.pdf
+*.docx
+*.xlsx
+
+
+# ============================================================
+# CREDENTIALS / KEYS / CERTIFICATES
+# ============================================================
+
+*.pem
+*.key
+*.crt
+*.cer
+*.p12
+*.pfx
+
+credentials.json
+service-account.json
+serviceAccount.json
+secrets.json
+
+# SSH
+id_rsa
+id_rsa.pub
+id_ed25519
+id_ed25519.pub
+
+
+# ============================================================
+# CLOUD / DEPLOYMENT
+# ============================================================
+
+# Vercel
+.vercel/
+
+# Netlify
+.netlify/
+
+# Firebase
+.firebase/
+
+# Render
+.render/
+
+# Railway
+.railway/
+
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.*
+.terraform.lock.hcl
+
+
+# ============================================================
+# LOCAL CONFIG
+# ============================================================
+
+config.local.*
+settings.local.*
+local.settings.json
+
+
+# ============================================================
+# BACKEND SPECIFIC
+# ============================================================
+
+backend/__pycache__/
+backend/.pytest_cache/
+backend/.mypy_cache/
+backend/.ruff_cache/
+backend/.venv/
+backend/venv/
+
+# FastAPI uploads / generated files
+backend/uploads/
+backend/downloads/
+backend/generated/
+backend/tmp/
+backend/logs/
+
+# Local DB
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+
+
+# ============================================================
+# FRONTEND SPECIFIC
+# ============================================================
+
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+frontend/.next/
+frontend/.vite/
+frontend/.cache/
+frontend/coverage/
+
+# Frontend local files
+frontend/uploads/
+frontend/downloads/
+frontend/tmp/
+frontend/logs/
+
+
+# ============================================================
+# KEEP THESE FILES
+# ============================================================
+
+!.gitkeep
+!.env.example
+!backend/.env.example
+!frontend/.env.example
